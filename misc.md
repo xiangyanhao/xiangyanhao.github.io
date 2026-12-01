@@ -11,7 +11,7 @@ permalink: /misc/
 - [《统计推断》](https://tieba.baidu.com/p/11033268922) （《数学女孩》同人，Tieba link provided）
     - Read the refined PDF version [here](/shared/stat_inference_ev.pdf)
 - [*Math Girls 0: Preliminary*](/shared/preliminary.pdf) （《数学女孩》同人，PDF provided）
-- [当轻小说遇上数学 ——结城浩《数学女孩》中的青春成长物语](/shared/math_girls_intro_NAL2026.pdf)（Introductory article on *Math Girls* series. Published on *NAL2026*, a Westlake-NAL-Club-hosted journal）
+- [当轻小说遇上数学 ——结城浩《数学女孩》中的青春成长物语](/shared/math_girls_intro_NAL2026.pdf)（an introductory article to *Math Girls* series, published on *NAL2026*, a Westlake-Animation-Club-hosted journal）
 
 ## AI Generated
 
