@@ -4,6 +4,9 @@
   <link rel="stylesheet" href="{{ 'assets/normalize.css' | relative_url }}">
   <link rel="stylesheet" href="{{ 'assets/open-color.css' | relative_url }}">
   <link rel="stylesheet" href="{{ 'assets/monophase/styles.css' | relative_url }}">
+  {% if page.math %}
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css" integrity="sha384-WwGtaC6ywCHxA5cstpj/3+xIZvTez8dq2IcBQaXRkenHZ7FVVq1ZROtURwfbtTlG" crossorigin="anonymous">
+  {% endif %}
   {% feed_meta %}
   {% seo %}
 
