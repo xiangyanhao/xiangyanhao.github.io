@@ -19,7 +19,7 @@ RRR Week 的周五，也就是 12 月 11 日，早上五点多爬起来，乘坐
 
 虽然说考试成绩不重要，但还是要记得去考：周一考 CS194，周三考 CS168，周四考 EECS126，周五考 CE93，然后就没了。
 
-## CS194-61A
+## CS194-61A: Functional Programming and AI-Assisted Application Development (The 4th Unit of CS 61A)
 
 这门课的期末考试只考 Gleam 和解释器，而且考试时间很短（50 分钟）。考试地点在北边的 Gateway，坐 52 路过去。
 
@@ -31,7 +31,7 @@ RRR Week 的周五，也就是 12 月 11 日，早上五点多爬起来，乘坐
 
 总之算是一个比较轻松的小测。不过由于 CS61A 的关系，这门课的等级成绩到现在还没出。
 
-## CS168
+## CS168: Introduction to the Internet: Architecture and Protocols
 
 星期三早八考这个最没底的玩意，早上六点半起来先买个麦满分当早饭，然后坐校园环线到 Pimentel 考场。到得太早，考场甚至没开门，于是先在旁边教学楼待了一会儿。
 
@@ -39,7 +39,7 @@ RRR Week 的周五，也就是 12 月 11 日，早上五点多爬起来，乘坐
 
 这门课的出分效率高得离谱（当天晚上就出了，CCF 能不能学一学），总之就是 Wireless，Congestion Control 啥的被扣了一堆分，Regrade 结束之后比平均分还略低一点。不过因为期中还行，最终总成绩还是拉到 A 了。
 
-## EECS126
+## EECS126: Probability and Random Processes
 
 这门课的考试是星期四的十一点半开始，在 Physics Building 的大报告厅。跟 Pimentel 一样，做卷子得把头往下低，比较难受。
 
@@ -53,7 +53,7 @@ RRR Week 的周五，也就是 12 月 11 日，早上五点多爬起来，乘坐
 
 最终 136/161 分结算（有 1 分是填学号的 Bonus Credit），总评成绩为 A。
 
-## CE93
+## CE93: Engineering Data Analysis
 
 最后一门考试，星期五九点半，在北面的 Davis（一开始跟 EECS126 一样定在 Physics Building，但是那边没有方便放电脑的桌子，所以换了地方）。全开卷，Python/Mathematica 啥的随便用，而且基本上没啥难题，所以纯水。
 
