@@ -7,6 +7,8 @@ lang: zh-CN
 math: true
 ---
 
+> 本文已通过洛谷专栏审核：[luogu.com.cn/article/sfvjsuzu](https://www.luogu.com.cn/article/sfvjsuzu)。
+
 UC Berkeley 的期末周已经过去，今天是圣诞节，再过几天就要回国了，趁着现在对期末考试的记忆还在，参照 OIer 写游记的方式写一个 UC Berkeley 的考试游记。
 
 ## RRR Week
